@@ -1,0 +1,13 @@
+{
+  "name": "polito-seat-monitor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Standalone HTTP monitor for Polito event seat availability",
+  "main": "monitor.js",
+  "scripts": {
+    "start": "bun monitor.js"
+  },
+  "dependencies": {
+    "cheerio": "^1.1.2"
+  }
+}
